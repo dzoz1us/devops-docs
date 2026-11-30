@@ -12,7 +12,3 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://dzoz1us.github.io/devops-docs/`.
-
-## Проверка CI
-
-[Несуществующая страница](missing-page.md).
